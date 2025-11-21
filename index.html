@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defne Kolcu - Portfolyo</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #ffe6f2;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #ff4da6;
+            padding: 15px 0;
+            text-align: center;
+            z-index: 10;
+            box-shadow: 0 2px 10px rgba(255, 0, 128, 0.3);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* GENEL SECTIONS */
+        section {
+            padding: 100px 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            color: #ff1a8c;
+        }
+
+        /* ANA SAYFA */
+        .hero {
+            text-align: center;
+            padding-top: 130px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        /* KART TASARIMI */
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 3px 10px rgba(255, 0, 128, 0.2);
+        }
+
+        /* LİSTELER */
+        .list-item {
+            background: #ffd6ea;
+            padding: 12px;
+            border-radius: 10px;
+            margin: 10px 0;
+            font-weight: 500;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            nav a {
+                font-size: 16px;
+                margin: 0 10px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#ana">Ana Sayfa</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#spor">Spor Hayatım</a>
+        <a href="#oduller">Kazandığım Ödüller</a>
+    </nav>
+
+    <!-- ANA SAYFA -->
+    <section id="ana" class="hero">
+        <h1>Defne Kolcu</h1>
+        <p>Merhaba! Ben Defne. Bu benim kişisel portfolyo sitem. Spor hayatımı, kendimi ve başarılarımı burada görebilirsiniz. 💗</p>
+    </section>
+
+    <!-- HAKKIMDA -->
+    <section id="hakkimda">
+        <h2>Hakkımda</h2>
+        <div class="card">
+            <p>Ben Defne Kolcu! Resim yapmayı ve jimnastiğe gitmeyi çok severim. En sevdiğim ders Matemetiktir. İlgi alanlarım:</p>
+            <li>Resim yapmak</li>
+            <li>Jimnastik</li>
+            <li>Kitap okumak</li>
+
+        </div>
+    </section>
+
+    <!-- SPOR HAYATIM -->
+    <section id="spor">
+        <h2>Spor Hayatım</h2>
+        <div class="card">
+            <p>Sporu sadece yapmak için değil, sağlığımı korumak için yapıyorum. Düzenli olarak haftada 2 gün jimnastik yapıyorum geliştirmeye çalışıyorum.</p>
+
+            <div class="list-item">● Yaptığım antrenmenlar</div>
+            <div class="list-item">● Kendimi geliştirmeye yönelik girişimlerim</div>
+            <div class="list-item">● Sporla ilgili hedeflerim</div>
+            <h3>Bunların hepsine erken yaşta atıldım.</h3>
+        </div>
+    </section>
+
+    <!-- KAZANDIĞIM ÖDÜLLER -->
+    <section id="oduller">
+        <h2>Kazandığım Ödüller</h2>
+        <div class="card">
+            <div class="list-item">🏅 5 Yaşımda Kazandığım İlk Madalyam</div>
+            <div class="list-item">🏆 8 Yaşımda Kazandığım 2. Madalyam</div>
+            <br>
+            <br>
+            <div class="list-item">Unutmayın!</div>
+            <div class="list-item">Başarı, azim ve kararlılıkla gelir. Hayallerinizin peşinden gidin! Asla pes etmeyin. 💪🌟</div>
+        </div>
+    </section>
+    <footer>
+        <p style="text-align: center; padding: 20px; background: #ff4da6; color: white;">&copy; 2025 Defne Kolcu - Tüm Hakları Saklıdır</p>
+        <p style="text-align: center; padding-bottom: 20px;">Developed by MEG Software</p>
+    </footer>
+</body>
+</html>
